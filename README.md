@@ -1,3 +1,5 @@
+<title>特别生日祝福</title> <风格> * { 优势：0; 缓冲：0; 盒子尺寸：边框盒; 字体家族：“Arial Rounded MT Bold”、“Helvetica Rounded”、Arial、无衬线; }
+    
     body {
         background: linear-gradient(135deg, #ff9a9e, #fad0c4);
         height: 100vh;
