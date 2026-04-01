@@ -1,3 +1,251 @@
+    body {
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        position: relative;
+    }
+    
+    .container {
+        width: 90%;
+        max-width: 500px;
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 20px;
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        padding: 30px;
+        text-align: center;
+        position: relative;
+        z-index: 10;
+        transition: transform 0.5s ease;
+    }
+    
+    .container:hover {
+        transform: translateY(-5px);
+    }
+    
+    .password-section {
+        transition: all 0.5s ease;
+    }
+    
+    .message-section {
+        display: none;
+        opacity: 0;
+        transition: opacity 1s ease;
+    }
+    
+    h1 {
+        color: #ff6b6b;
+        margin-bottom: 20px;
+        font-size: 2.5rem;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    
+    p {
+        color: #555;
+        margin-bottom: 25px;
+        font-size: 1.1rem;
+        line-height: 1.6;
+    }
+    
+    .password-form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .input-group {
+        position: relative;
+    }
+    
+    input[type="password"] {
+        width: 100%;
+        padding: 15px 20px;
+        border: 2px solid #ffd3b6;
+        border-radius: 50px;
+        font-size: 1.1rem;
+        outline: none;
+        transition: all 0.3s ease;
+    }
+    
+    input[type="password"]:focus {
+        border-color: #ffaaa5;
+        box-shadow: 0 0 10px rgba(255, 170, 165, 0.5);
+    }
+    
+    button {
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        border-radius: 50px;
+        font-size: 1.2rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-weight: bold;
+        letter-spacing: 1px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        background: linear-gradient(to right, #ff7b7f, #f8c0b0);
+    }
+    
+    .error-message {
+        color: #ff6b6b;
+        height: 20px;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+    
+    .message-content {
+        animation: fadeIn 1s ease forwards;
+    }
+    
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .birthday-cake {
+        width: 150px;
+        margin: 20px auto;
+        position: relative;
+    }
+    
+    .cake {
+        width: 120px;
+        height: 60px;
+        background: linear-gradient(#f8c0b0, #ffaaa5);
+        border-radius: 10px 10px 0 0;
+        margin: 0 auto;
+        position: relative;
+    }
+    
+    .icing {
+        width: 140px;
+        height: 20px;
+        background: #ffd3b6;
+        border-radius: 50%;
+        position: absolute;
+        top: -10px;
+        left: -10px;
+    }
+    
+    .candle {
+        width: 10px;
+        height: 40px;
+        background: #ff9a9e;
+        position: absolute;
+        top: -50px;
+        left: 55px;
+        border-radius: 5px 5px 0 0;
+    }
+    
+    .flame {
+        width: 15px;
+        height: 25px;
+        background: #ffde59;
+        border-radius: 50% 50% 20% 20%;
+        position: absolute;
+        top: -75px;
+        left: 52.5px;
+        animation: flicker 1s infinite alternate;
+        box-shadow: 0 0 15px #ffde59;
+    }
+    
+    @keyframes flicker {
+        0% { transform: scale(1); opacity: 0.9; }
+        100% { transform: scale(1.1); opacity: 1; }
+    }
+    
+    .balloon {
+        position: absolute;
+        width: 50px;
+        height: 60px;
+        border-radius: 50%;
+        z-index: 1;
+    }
+    
+    .balloon:before {
+        content: "";
+        position: absolute;
+        bottom: -20px;
+        left: 25px;
+        height: 30px;
+        width: 2px;
+        background: rgba(0, 0, 0, 0.2);
+    }
+    
+    .balloon:nth-child(1) {
+        background: radial-gradient(circle at 30% 30%, #ff9a9e, #ff6b6b);
+        top: 10%;
+        left: 10%;
+        animation: float 8s infinite ease-in-out;
+    }
+    
+    .balloon:nth-child(2) {
+        background: radial-gradient(circle at 30% 30%, #ffde59, #ffb347);
+        top: 15%;
+        right: 15%;
+        animation: float 10s infinite ease-in-out;
+    }
+    
+    .balloon:nth-child(3) {
+        background: radial-gradient(circle at 30% 30%, #a7e9af, #66bb6a);
+        bottom: 10%;
+        left: 20%;
+        animation: float 12s infinite ease-in-out;
+    }
+    
+    .balloon:nth-child(4) {
+        background: radial-gradient(circle at 30% 30%, #a8dadc, #457b9d);
+        bottom: 15%;
+        right: 10%;
+        animation: float 9s infinite ease-in-out;
+    }
+    
+    @keyframes float {
+        0% { transform: translateY(0) rotate(0); }
+        50% { transform: translateY(-20px) rotate(5deg); }
+        100% { transform: translateY(0) rotate(0); }
+    }
+    
+    .confetti {
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        background-color: #ffde59;
+        opacity: 0;
+    }
+    
+    .heart {
+        position: absolute;
+        font-size: 2rem;
+        color: #ff6b6b;
+        opacity: 0;
+        z-index: 0;
+    }
+    
+    .footer-note {
+        margin-top: 20px;
+        color: #888;
+        font-size: 0.9rem;
+    }
+    
+    @media (max-width: 600px) {
+        .container {
+            padding: 20px;
+        }
+        
+        h1 {
+            font-size: 2rem;
+        }
+    }
+</style>
 <div class="container">
     <div class="password-section" id="passwordSection">
         <h1>🎂 特别生日祝福 🎂</h1>
