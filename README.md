@@ -1,5 +1,4 @@
 <title>特别生日祝福</title> <风格> * { 优势：0; 缓冲：0; 盒子尺寸：边框盒; 字体家族：“Arial Rounded MT Bold”、“Helvetica Rounded”、Arial、无衬线; }
-    
     body {
         background: linear-gradient(135deg, #ff9a9e, #fad0c4);
         height: 100vh;
@@ -276,19 +275,19 @@
                 <div class="cake"></div>
             </div>
             
-            <p>注意备注是否要去冰!</p>
-            <p>不要用量杯直接去沫！</p>
-            <p>打包外卖记得放吸管，</p>
-            <p>水果不能直接放地上！</p>
+            <p>亲爱的！</p>
+            <p>在这特别的日子里，愿你被幸福和快乐包围！</p>
+            <p>愿你的每一天都如阳光般灿烂，</p>
+            <p>愿你的每个梦想都如星辰般闪耀！</p>
             <p>新的一岁，新的开始，</p>
             <p>愿所有的美好都如期而至！</p>
             
             <div class="birthday-wish">
                 <p>🎈 永远年轻，永远热泪盈眶 🎈</p>
-                <p>✨ 愿你拥有最美好的一年！好好做奶茶！ ✨</p>
+                <p>✨ 愿你拥有最美好的一年！ ✨</p>
             </div>
             
-            <p class="footer-note">这份祝福专属于你，再次祝你生日快乐！多做奶茶</p>
+            <p class="footer-note">这份祝福专属于你，再次祝你生日快乐！</p>
         </div>
     </div>
 </div>
@@ -302,7 +301,7 @@
         const errorMessage = document.getElementById('errorMessage');
         
         // 正确的密码 - 这里设置为20231126（可以根据需要修改）
-        const correctPassword = '19981117';
+        const correctPassword = '20070209';
         
         submitBtn.addEventListener('click', function() {
             const enteredPassword = passwordInput.value.trim();
@@ -401,3 +400,4 @@
         }
     });
 </script>
+
